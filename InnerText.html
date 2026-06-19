@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Password Strength Example</title>
+
+    <script>
+        function validate() {
+            let msg;
+
+            if (document.getElementById("userpwd").value.length > 5) {
+                msg = "Good";
+            } else {
+                msg = "Poor";
+            }
+
+            document.getElementById("pwdloc").innerText = msg;
+        }
+    </script>
+</head>
+
+<body>
+    <div class="divClass">
+        <form name="myForm">
+
+            <input
+                type="password"
+                id="userpwd"
+                name="userpwd"
+                onkeyup="validate()"
+                placeholder="Enter Password"
+            >
+
+            <br><br>
+
+            Strength :
+            <span id="pwdloc">No Strength</span>
+
+        </form>
+    </div>
+</body>
+</html>

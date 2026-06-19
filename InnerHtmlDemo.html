@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Button Click Example</title>
+
+    <script>
+        function loadCommentForm() {
+
+            var data =
+                "Name:<br>" +
+                "<input type='text' name='name'><br><br>" +
+                "<textarea rows='5' cols='50'></textarea><br><br>" +
+                "<input type='submit' value='Submit'>";
+
+            document.getElementById("commentDiv").innerHTML = data;
+        }
+    </script>
+</head>
+
+<body>
+    <div class="divClass">
+        <form name="myForm">
+
+            <button
+                id="btn"
+                type="button"
+                onclick="loadCommentForm()">
+                Comment
+            </button>
+
+            <div id="commentDiv"></div>
+
+        </form>
+    </div>
+</body>
+</html>
